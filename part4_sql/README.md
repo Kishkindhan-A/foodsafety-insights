@@ -523,3 +523,6 @@ SUM(CASE WHEN score>=28 THEN 1 ELSE 0 END) AS c_visits FROM inspections WHERE in
     n  scored  mean_score  c_visits
 21288   21279   13.403167      2646
 ```
+## Checking the follow-up counts
+
+The 60-day follow-up query includes only initial inspections that scored 14 or higher and had a full 60 days of data after the visit. Of the 8,016 eligible inspections, 7,146 had a documented re-inspection within 60 days. That leaves 870 visits without a recorded re-inspection in that window. Of the visits that did receive a follow-up, 5,336 had a follow-up score in the A band.

@@ -56,3 +56,6 @@ The result is limited to businesses that had an observed scored initial visit in
 - The cuisine and borough mix comparison explains about half the Southgate–Old Quarter gap.
 - Small-cell results are useful for data review, and individual decisions should rely on documented inspection histories.
 - The patterns describe a synthetic city and an observed inspection schedule.
+## Why I used a minimum sample size
+
+One borough-and-cuisine group averaged 34.25 points across just 4 inspections. After requiring at least 30 inspections per group, the highest average was 21.13 points across 62 inspections. This shows how a few visits can move a small group's average. I use the heatmap to spot patterns worth checking and review each establishment's own inspection history before drawing conclusions about it.
